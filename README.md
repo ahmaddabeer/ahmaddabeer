@@ -1,65 +1,85 @@
-# Dabeer Ahmad
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f4e79,100:4FC3F7&height=200&section=header&text=Dabeer%20Ahmad&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Android%20Developer&descAlignY=68&descSize=22" alt="Dabeer Ahmad banner" />
+</p>
 
-**Android Developer | Kotlin | Jetpack Compose**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Android+Developer;Kotlin+%7C+Jetpack+Compose;MVVM+%7C+Hilt+%7C+Room+%7C+Retrofit;Open+to+Android+internships+%26+jobs" alt="Typing animation" />
+</p>
 
-B.Tech Computer Science & Engineering Student · Pre-Final Year
-
-I'm an Android developer interested in building clean, modern and functional mobile applications using Kotlin and Jetpack Compose. I enjoy learning new technologies and turning ideas into practical applications.
-
-[GitHub](https://github.com/ahmaddabeer) · [LinkedIn](https://www.linkedin.com/in/dabeer-ahmad-70662b327/) · [LeetCode](https://leetcode.com/u/DABEER_AHMAD/) · [Email](mailto:ahmaddabeer36@gmail.com)
-
----
-
-## Tech Stack
-
-**Languages:** Kotlin, Java
-
-**Android:** Jetpack Compose, Android SDK, MVVM Architecture
-
-**Database & Backend:** Room Database, Firebase, REST APIs
-
-**Tools:** Android Studio, Git, GitHub
+<p align="center">
+  <a href="https://github.com/ahmaddabeer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/dabeer-ahmad-70662b327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/DABEER_AHMAD/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="mailto:ahmaddabeer36@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
-## Featured Projects
+## 👨‍💻 About Me
 
-My functional Android applications built with modern development practices.
+B.Tech Computer Science & Engineering student (pre-final year) who loves building clean, modern Android apps with **Kotlin** and **Jetpack Compose**.
 
-| Project | Description | |
-|---|---|---|
-| **FamilyFund** | working....  | [Repository↗](https://github.com/ahmaddabeer/FamilyFund)|
-| **TaskFlow**  | Task Tracker App | [Repository↗](https://github.com/ahmaddabeer/TaskFlow)|
-| **ShopSphere** | E-Commerce App |[Repository ↗](https://github.com/ahmaddabeer/ShopSphere)
-| **MNote** | Make Note |[Repository ↗](https://github.com/ahmaddabeer/MNote) |
-| **ExpensesTracker** | Track your Expenses  | [Repository ↗](https://github.com/ahmaddabeer/ExpenseTracker) |
-| **QRGen** | QR Code Generator Android Application | [Repository ↗](https://github.com/ahmaddabeer/QRGen) |
-| **Nexlevr**   | Clone of Nexlevr.com  |[Repository ↗](https://github.com/ahmaddabeer/NEXLEVER)  |
+- 💼 Android Development Intern at **Auspify Technologies**, where I built 5 apps
+- 🧩 Another internship project: **Nexlevr**, a clone of Nexlevr.com
+- 🏗️ I work with **MVVM**, **Hilt**, **Room**, **Retrofit** and **Coroutines & Flow**
+- 🔎 Looking for an Android internship or entry-level role
 
 ---
 
-## Practice Projects
+## 🛠️ Tech Stack
 
-Projects built while learning programming and Android development.
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,firebase,git,github" />
+</p>
 
-- [BMI Buddy](https://github.com/ahmaddabeer/BMI-Buddy)
-- [MySocietyHub](https://github.com/ahmaddabeer/MySocietyHub)
-- [RandView](https://github.com/ahmaddabeer/RandView)
-- [To-Do List](https://github.com/ahmaddabeer/To-Do_List)
-- [Iknow Repeat](https://github.com/ahmaddabeer/iknow_Repeat)
-- [SIET Fist Year](https://github.com/ahmaddabeer/SIET-First-Year)
+<p>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+  <img src="https://img.shields.io/badge/Material%203-757575?style=flat-square&logo=materialdesign&logoColor=white" />
+  <img src="https://img.shields.io/badge/MVVM-3DDC84?style=flat-square&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hilt-0F9D58?style=flat-square" />
+  <img src="https://img.shields.io/badge/Room-4285F4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Retrofit-48B983?style=flat-square" />
+  <img src="https://img.shields.io/badge/Coroutines%20%26%20Flow-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Coil-2C9FD8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Navigation%20Compose-3DDC84?style=flat-square" />
+</p>
 
 ---
 
-## GitHub Activity
+## 🚀 Featured Projects
+
+| | Project | What it does | Tech | Status |
+|:-:|---|---|---|:-:|
+| 🛍️ | [**ShopSphere**](https://github.com/ahmaddabeer/ShopSphere) | Shopping app with API products, search and Loading/Success/Error states | Compose, MVVM, Retrofit, StateFlow, Coil | 🚧 In development |
+| 📝 | [**MNote**](https://github.com/ahmaddabeer/MNote) | Create, view, edit and delete notes, stored locally | Compose, MVVM, Room, Hilt, Flow | ✅ Done |
+| 💰 | [**ExpenseTracker**](https://github.com/ahmaddabeer/ExpenseTracker) | Add, view, edit and delete daily expenses | Compose, MVVM, Room, Hilt, Navigation | 🚧 In progress |
+| ✅ | [**TaskFlow**](https://github.com/ahmaddabeer/TaskFlow) | Task manager with today, upcoming and overdue tasks | Compose, MVVM, Room, Flow | 🚧 In development |
+| 🔲 | [**QRGen**](https://github.com/ahmaddabeer/QRGen) | Generate QR codes, save to Gallery and share ([Download APK](https://github.com/ahmaddabeer/QRGen/releases/tag/v1.0.0)) | Compose, ZXing, MediaStore | 🚀 Released v1.0.0 |
+| 🌐 | [**Nexlevr**](https://github.com/ahmaddabeer/NEXLEVER) | Clone of Nexlevr.com, built during an internship | Kotlin, Compose | ✅ Internship project |
+| 👪 | [**FamilyFund**](https://github.com/ahmaddabeer/FamilyFund) | Android app | Kotlin | 🚧 In development |
+
+---
+
+## 📚 Practice Projects
+
+[BMI Buddy](https://github.com/ahmaddabeer/BMI-Buddy) · [MySocietyHub](https://github.com/ahmaddabeer/MySocietyHub) · [RandView](https://github.com/ahmaddabeer/RandView) · [To-Do List](https://github.com/ahmaddabeer/To-Do_List) · [Iknow Repeat](https://github.com/ahmaddabeer/iknow_Repeat) · [SIET First Year](https://github.com/ahmaddabeer/SIET-First-Year)
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=ahmaddabeer&show_icons=true&hide_border=true&theme=transparent" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmaddabeer&layout=compact&hide_border=true&theme=transparent" />
 </p>
-
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ahmaddabeer&hide_border=true&theme=transparent" />
+</p>
 
 <p align="center">
   <i>Building, learning and improving — one project at a time.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FC3F7,100:1f4e79&height=100&section=footer" />
 </p>
