@@ -50,10 +50,10 @@ B.Tech Computer Science & Engineering student (pre-final year) who loves buildin
 
 | | Project | What it does | Tech | Status |
 |:-:|---|---|---|:-:|
-| 🛍️ | [**ShopSphere**](https://github.com/ahmaddabeer/ShopSphere) | Shopping app with API products, search and Loading/Success/Error states | Compose, MVVM, Retrofit, StateFlow, Coil | 🚧 In development |
+| 🛍️ | [**ShopSphere**](https://github.com/ahmaddabeer/ShopSphere) | Shopping app with API products, search and Loading/Success/Error states | Compose, MVVM, Retrofit, StateFlow, Coil | ✅ Done |
 | 📝 | [**MNote**](https://github.com/ahmaddabeer/MNote) | Create, view, edit and delete notes, stored locally | Compose, MVVM, Room, Hilt, Flow | ✅ Done |
-| 💰 | [**ExpenseTracker**](https://github.com/ahmaddabeer/ExpenseTracker) | Add, view, edit and delete daily expenses | Compose, MVVM, Room, Hilt, Navigation | 🚧 In progress |
-| ✅ | [**TaskFlow**](https://github.com/ahmaddabeer/TaskFlow) | Task manager with today, upcoming and overdue tasks | Compose, MVVM, Room, Flow | 🚧 In development |
+| 💰 | [**ExpenseTracker**](https://github.com/ahmaddabeer/ExpenseTracker) | Add, view, edit and delete daily expenses | Compose, MVVM, Room, Hilt, Navigation | ✅ Done |
+| ✅ | [**TaskFlow**](https://github.com/ahmaddabeer/TaskFlow) | Task manager with today, upcoming and overdue tasks | Compose, MVVM, Room, Flow | ✅ Done |
 | 🔲 | [**QRGen**](https://github.com/ahmaddabeer/QRGen) | Generate QR codes, save to Gallery and share ([Download APK](https://github.com/ahmaddabeer/QRGen/releases/tag/v1.0.0)) | Compose, ZXing, MediaStore | 🚀 Released v1.0.0 |
 | 🌐 | [**Nexlevr**](https://github.com/ahmaddabeer/NEXLEVER) | Clone of Nexlevr.com, built during an internship | Kotlin, Compose | ✅ Internship project |
 | 👪 | [**FamilyFund**](https://github.com/ahmaddabeer/FamilyFund) | Android app | Kotlin | 🚧 In development |
