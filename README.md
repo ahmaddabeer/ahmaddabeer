@@ -79,7 +79,13 @@ Pre-final year B.Tech Computer Science & Engineering student who ships clean, mo
 <sub>⚙️ Auto-updated every 6 hours from the GitHub API. Nothing here is hand-edited.</sub>
  
 <!--CONTRIB:START-->
-> 🌱 No external contributions yet. This section fills itself automatically as soon as I open a PR or issue in someone else's repository.
+**0** merged PRs &nbsp;·&nbsp; **1** open PRs &nbsp;·&nbsp; **0** issues reported &nbsp;·&nbsp; **1** repositories
+
+| Repository | Contribution | Status | Updated |
+|---|---|:-:|:-:|
+| [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) | [chore(ui): migrate deprecated Compose clipboard, bottom sheet, and sl…](https://github.com/abhayguptas/wrapkit/pull/14) (#14) | 🟢 Open | 45m ago |
+
+**Contributed to:** [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit)
 <!--CONTRIB:END-->
  
 ---
@@ -87,7 +93,14 @@ Pre-final year B.Tech Computer Science & Engineering student who ships clean, mo
 ## ⚡ Recent Activity
  
 <!--ACTIVITY:START-->
-_Loading on first workflow run…_
+- 💬 Commented on [#14](https://github.com/abhayguptas/wrapkit/pull/14) in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>45m ago</sub>
+- 🍴 Forked [duckduckgo/Android](https://github.com/duckduckgo/Android) &nbsp;<sub>1h ago</sub>
+- 💬 Commented on [#11168](https://github.com/duckduckgo/Android/issues/11168) in [duckduckgo/Android](https://github.com/duckduckgo/Android) &nbsp;<sub>1h ago</sub>
+- 💬 Commented on [#3](https://github.com/Synisoft/HaystackDroid/issues/3) in [Synisoft/HaystackDroid](https://github.com/Synisoft/HaystackDroid) &nbsp;<sub>2h ago</sub>
+- 💬 Commented on [#7](https://github.com/abhayguptas/wrapkit/issues/7) in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>4h ago</sub>
+- 🔀 Opened PR [#14]() in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>4h ago</sub>
+- 🍴 Forked [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>18h ago</sub>
+- 🐛 Labeled issue [#1](https://github.com/ahmaddabeer/QRGen/issues/1) in [ahmaddabeer/QRGen](https://github.com/ahmaddabeer/QRGen) &nbsp;<sub>22h ago</sub>
 <!--ACTIVITY:END-->
  
 <p align="center">
