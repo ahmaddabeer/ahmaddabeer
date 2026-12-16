@@ -79,13 +79,14 @@ Pre-final year B.Tech Computer Science & Engineering student who ships clean, mo
 <sub>⚙️ Auto-updated every 6 hours from the GitHub API. Nothing here is hand-edited.</sub>
  
 <!--CONTRIB:START-->
-**0** merged PRs &nbsp;·&nbsp; **1** open PRs &nbsp;·&nbsp; **0** issues reported &nbsp;·&nbsp; **1** repositories
+**0** merged PRs &nbsp;·&nbsp; **2** open PRs &nbsp;·&nbsp; **0** issues reported &nbsp;·&nbsp; **2** repositories
 
 | Repository | Contribution | Status | Updated |
 |---|---|:-:|:-:|
-| [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) | [chore(ui): migrate deprecated Compose clipboard, bottom sheet, and sl…](https://github.com/abhayguptas/wrapkit/pull/14) (#14) | 🟢 Open | 45m ago |
+| [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) | [Add ABI validation and API dump check for crawlclick and crawlclick-c…](https://github.com/crawlclick/crawlclick-android/pull/6) (#6) | 🟢 Open | 3h ago |
+| [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) | [chore(ui): migrate deprecated Compose clipboard, bottom sheet, and sl…](https://github.com/abhayguptas/wrapkit/pull/14) (#14) | 🟢 Open | 4h ago |
 
-**Contributed to:** [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit)
+**Contributed to:** [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) · [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit)
 <!--CONTRIB:END-->
  
 ---
@@ -93,14 +94,14 @@ Pre-final year B.Tech Computer Science & Engineering student who ships clean, mo
 ## ⚡ Recent Activity
  
 <!--ACTIVITY:START-->
-- 💬 Commented on [#14](https://github.com/abhayguptas/wrapkit/pull/14) in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>45m ago</sub>
-- 🍴 Forked [duckduckgo/Android](https://github.com/duckduckgo/Android) &nbsp;<sub>1h ago</sub>
-- 💬 Commented on [#11168](https://github.com/duckduckgo/Android/issues/11168) in [duckduckgo/Android](https://github.com/duckduckgo/Android) &nbsp;<sub>1h ago</sub>
-- 💬 Commented on [#3](https://github.com/Synisoft/HaystackDroid/issues/3) in [Synisoft/HaystackDroid](https://github.com/Synisoft/HaystackDroid) &nbsp;<sub>2h ago</sub>
-- 💬 Commented on [#7](https://github.com/abhayguptas/wrapkit/issues/7) in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>4h ago</sub>
-- 🔀 Opened PR [#14]() in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>4h ago</sub>
-- 🍴 Forked [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>18h ago</sub>
-- 🐛 Labeled issue [#1](https://github.com/ahmaddabeer/QRGen/issues/1) in [ahmaddabeer/QRGen](https://github.com/ahmaddabeer/QRGen) &nbsp;<sub>22h ago</sub>
+- 🔀 Opened PR [#6]() in [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) &nbsp;<sub>3h ago</sub>
+- 🐛 Assigned issue [#3](https://github.com/Synisoft/HaystackDroid/issues/3) in [Synisoft/HaystackDroid](https://github.com/Synisoft/HaystackDroid) &nbsp;<sub>9h ago</sub>
+- 💬 Commented on [#14](https://github.com/abhayguptas/wrapkit/pull/14) in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>10h ago</sub>
+- 🍴 Forked [duckduckgo/Android](https://github.com/duckduckgo/Android) &nbsp;<sub>11h ago</sub>
+- 💬 Commented on [#3](https://github.com/Synisoft/HaystackDroid/issues/3) in [Synisoft/HaystackDroid](https://github.com/Synisoft/HaystackDroid) &nbsp;<sub>12h ago</sub>
+- 💬 Commented on [#7](https://github.com/abhayguptas/wrapkit/issues/7) in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>13h ago</sub>
+- 🔀 Opened PR [#14]() in [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>14h ago</sub>
+- 🍴 Forked [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) &nbsp;<sub>1d ago</sub>
 <!--ACTIVITY:END-->
  
 <p align="center">
