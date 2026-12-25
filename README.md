@@ -83,9 +83,9 @@ Pre-final year B.Tech Computer Science & Engineering student who ships clean, mo
 
 | Repository | Contribution | Status | Updated |
 |---|---|:-:|:-:|
-| [crawlclick/talent](https://github.com/crawlclick/talent) | [Add profile page for Dabeer Ahmad](https://github.com/crawlclick/talent/pull/7) (#7) | 🟣 Merged | 4h ago |
+| [crawlclick/talent](https://github.com/crawlclick/talent) | [Add profile page for Dabeer Ahmad](https://github.com/crawlclick/talent/pull/7) (#7) | 🟣 Merged | 13h ago |
 | [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) | [Add ABI validation and API dump check for crawlclick and crawlclick-c…](https://github.com/crawlclick/crawlclick-android/pull/6) (#6) | 🟣 Merged | 5d ago |
-| [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) | [chore(ui): migrate deprecated Compose clipboard, bottom sheet, and sl…](https://github.com/abhayguptas/wrapkit/pull/14) (#14) | 🟣 Merged | 7d ago |
+| [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) | [chore(ui): migrate deprecated Compose clipboard, bottom sheet, and sl…](https://github.com/abhayguptas/wrapkit/pull/14) (#14) | 🟣 Merged | 8d ago |
 
 **Contributed to:** [crawlclick/talent](https://github.com/crawlclick/talent) · [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) · [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit)
 <!--CONTRIB:END-->
@@ -95,10 +95,10 @@ Pre-final year B.Tech Computer Science & Engineering student who ships clean, mo
 ## ⚡ Recent Activity
  
 <!--ACTIVITY:START-->
-- 🔀 Merged PR [#7]() in [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>4h ago</sub>
-- 💬 Commented on [#10](https://github.com/crawlclick/crawlclick-android/issues/10) in [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) &nbsp;<sub>15h ago</sub>
-- 🔀 Opened PR [#7]() in [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>20h ago</sub>
-- 🍴 Forked [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>21h ago</sub>
+- 🔀 Merged PR [#7]() in [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>13h ago</sub>
+- 💬 Commented on [#10](https://github.com/crawlclick/crawlclick-android/issues/10) in [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) &nbsp;<sub>1d ago</sub>
+- 🔀 Opened PR [#7]() in [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>1d ago</sub>
+- 🍴 Forked [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>1d ago</sub>
 - ⬆️ Pushed 1 commit to [ahmaddabeer/crawlclick-android](https://github.com/ahmaddabeer/crawlclick-android) &nbsp;<sub>6d ago</sub>
 - 🔀 Merged PR [#6]() in [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) &nbsp;<sub>5d ago</sub>
 - 💬 Commented on [#6](https://github.com/crawlclick/crawlclick-android/pull/6) in [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) &nbsp;<sub>6d ago</sub>
