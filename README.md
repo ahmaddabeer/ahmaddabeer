@@ -83,7 +83,7 @@ Pre-final year B.Tech Computer Science & Engineering student who ships clean, mo
 
 | Repository | Contribution | Status | Updated |
 |---|---|:-:|:-:|
-| [crawlclick/talent](https://github.com/crawlclick/talent) | [Add profile page for Dabeer Ahmad](https://github.com/crawlclick/talent/pull/7) (#7) | 🟣 Merged | 23h ago |
+| [crawlclick/talent](https://github.com/crawlclick/talent) | [Add profile page for Dabeer Ahmad](https://github.com/crawlclick/talent/pull/7) (#7) | 🟣 Merged | 1d ago |
 | [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) | [Add ABI validation and API dump check for crawlclick and crawlclick-c…](https://github.com/crawlclick/crawlclick-android/pull/6) (#6) | 🟣 Merged | 6d ago |
 | [abhayguptas/wrapkit](https://github.com/abhayguptas/wrapkit) | [chore(ui): migrate deprecated Compose clipboard, bottom sheet, and sl…](https://github.com/abhayguptas/wrapkit/pull/14) (#14) | 🟣 Merged | 8d ago |
 
@@ -95,7 +95,7 @@ Pre-final year B.Tech Computer Science & Engineering student who ships clean, mo
 ## ⚡ Recent Activity
  
 <!--ACTIVITY:START-->
-- 🔀 Merged PR [#7]() in [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>23h ago</sub>
+- 🔀 Merged PR [#7]() in [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>1d ago</sub>
 - 💬 Commented on [#10](https://github.com/crawlclick/crawlclick-android/issues/10) in [crawlclick/crawlclick-android](https://github.com/crawlclick/crawlclick-android) &nbsp;<sub>1d ago</sub>
 - 🔀 Opened PR [#7]() in [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>1d ago</sub>
 - 🍴 Forked [crawlclick/talent](https://github.com/crawlclick/talent) &nbsp;<sub>1d ago</sub>
